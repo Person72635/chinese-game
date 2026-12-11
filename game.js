@@ -177,7 +177,7 @@ function answer(btn, phrase) {
   fb.className = "feedback " + (hit ? "ok" : "bad");
   $("feedback-text").innerHTML = hit
     ? "正确！ Correct"
-    : `正确答案 Correct answer <span class="answer">${state.item.p}</span>`;
+    : `正确答案 <br class="br-mobile">Correct answer <span class="answer">${state.item.p}</span>`;
   $("btn-next").textContent = state.deck.length ? "继续 Continue" : "完成 Finish";
   $("btn-next").focus();
 }
