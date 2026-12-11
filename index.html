@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>汉字游戏 — Chinese Character Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="title">汉字游戏</h1>
+    <div id="score" class="score hidden">
+      <span id="score-correct">0</span>/<span id="score-total">0</span>
+      <span id="streak" class="streak hidden"></span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Level select -->
+    <section id="screen-menu" class="card">
+      <h2 class="heading">选课文 <span class="heading-sub">Choose lessons</span></h2>
+      <div id="lesson-grid" class="lesson-grid"></div>
+      <div class="menu-actions">
+        <button id="btn-all" type="button" class="btn btn-ghost">全选 Select all</button>
+        <button id="btn-none" type="button" class="btn btn-ghost">清空 Clear</button>
+      </div>
+      <p id="menu-count" class="count"></p>
+      <button id="btn-start" type="button" class="btn btn-primary btn-big">开始 Start</button>
+    </section>
+
+    <!-- Game -->
+    <section id="screen-game" class="card hidden">
+      <div class="game-top">
+        <button id="btn-back" type="button" class="btn btn-ghost">‹ 菜单 Menu</button>
+        <button id="btn-finish" type="button" class="btn btn-ghost">结束 Finish ›</button>
+      </div>
+      <p class="prompt">哪个词有这个字？Which phrase contains this character?</p>
+      <div class="char-card">
+        <span id="char" class="char"></span>
+        <span id="char-lesson" class="char-lesson"></span>
+      </div>
+      <div id="options" class="options"></div>
+      <div id="feedback" class="feedback hidden">
+        <div id="feedback-text" class="feedback-text"></div>
+        <button id="btn-next" type="button" class="btn btn-primary">继续 Continue</button>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section id="screen-finish" class="card hidden">
+      <h2 class="heading">完成！ <span class="heading-sub">Results</span></h2>
+      <div class="stats">
+        <div class="stat"><span id="stat-score" class="stat-num"></span><span class="stat-label">正确 Correct</span></div>
+        <div class="stat"><span id="stat-acc" class="stat-num"></span><span class="stat-label">准确率 Accuracy</span></div>
+        <div class="stat"><span id="stat-streak" class="stat-num"></span><span class="stat-label">最高连击 Best streak</span></div>
+        <div class="stat"><span id="stat-chars" class="stat-num"></span><span class="stat-label">字 Characters</span></div>
+      </div>
+      <p id="stat-lessons" class="count"></p>
+      <div class="finish-actions">
+        <button id="btn-again" type="button" class="btn btn-primary btn-big">再来一次 Play again</button>
+        <button id="btn-menu2" type="button" class="btn btn-ghost btn-big">菜单 Menu</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
