@@ -6,8 +6,9 @@ const $ = (id) => document.getElementById(id);
 const lessons = [...new Set(DATA.map((r) => r.t))].sort((a, b) => a - b);
 
 const state = {
-  selected: new Set(lessons),
+  selected: new Set(),
   pool: [],
+  deck: [],
   item: null,
   seen: new Set(),
   correct: 0,
@@ -36,6 +37,16 @@ const shuffle = (arr) => {
 
 const uniquePhrases = (rows) => [...new Set(rows.map((r) => r.p))];
 
+// A distractor containing the prompt character would be a second "correct"
+// answer (e.g. 假期 and 真假 both contain 假), so only rows with at least
+// 3 clean distractors are playable.
+const validRows = (rows) =>
+  rows.filter(
+    (item) =>
+      uniquePhrases(rows).filter((p) => p !== item.p && !p.includes(item.c))
+        .length >= 3
+  );
+
 /* ---------- menu ---------- */
 
 function renderMenu() {
@@ -56,9 +67,10 @@ function renderMenu() {
     grid.appendChild(chip);
   }
 
-  const n = DATA.filter((r) => state.selected.has(r.t)).length;
+  const rows = DATA.filter((r) => state.selected.has(r.t));
+  const n = validRows(rows).length;
   $("menu-count").textContent = `${state.selected.size} lesson(s) selected, ${n} characters`;
-  $("btn-start").disabled = uniquePhrases(DATA.filter((r) => state.selected.has(r.t))).length < 4;
+  $("btn-start").disabled = n === 0;
   if ($("btn-start").disabled) {
     $("menu-count").textContent += " — select at least 1 lesson to play";
   }
@@ -82,10 +94,6 @@ function show(screen) {
   $("score").classList.toggle("hidden", screen !== "game");
 }
 
-function allSeen() {
-  return state.seen.size >= new Set(state.pool.map((r) => r.c)).size;
-}
-
 function showFinish() {
   const acc = state.total ? Math.round((state.correct / state.total) * 100) : 0;
   const poolChars = new Set(state.pool.map((r) => r.c)).size;
@@ -107,29 +115,21 @@ function updateScore() {
 }
 
 function pickDistractors(item) {
-  const phrases = uniquePhrases(state.pool).filter((p) => p !== item.p);
-
-  // Prefer options that don't also contain the character (avoids ambiguity,
-  // e.g. 园 appears in both 颐和园 and 花园).
-  const clean = phrases.filter((p) => !p.includes(item.c));
-  let picked = shuffle(clean).slice(0, 3);
-  if (picked.length < 3) {
-    const rest = phrases.filter((p) => !picked.includes(p));
-    picked = picked.concat(shuffle(rest).slice(0, 3 - picked.length));
-  }
-  return picked;
+  // Rows in the deck are guaranteed to have >= 3 clean distractors
+  return shuffle(
+    uniquePhrases(state.pool).filter(
+      (p) => p !== item.p && !p.includes(item.c)
+    )
+  ).slice(0, 3);
 }
 
 function nextQuestion() {
-  if (allSeen()) {
+  if (!state.deck.length) {
     showFinish();
     return;
   }
   state.answered = false;
-  // Draw from unseen characters first so every character appears before repeat
-  const unseen = state.pool.filter((r) => !state.seen.has(r.c));
-  const draw = unseen.length ? unseen : state.pool;
-  state.item = draw[Math.floor(Math.random() * draw.length)];
+  state.item = state.deck.pop();
   state.seen.add(state.item.c);
 
   const options = shuffle([state.item.p, ...pickDistractors(state.item)]);
@@ -178,12 +178,14 @@ function answer(btn, phrase) {
   $("feedback-text").innerHTML = hit
     ? "正确！ Correct"
     : `正确答案 Correct answer <span class="answer">${state.item.p}</span>`;
-  $("btn-next").textContent = allSeen() ? "完成 Finish" : "继续 Continue";
+  $("btn-next").textContent = state.deck.length ? "继续 Continue" : "完成 Finish";
   $("btn-next").focus();
 }
 
 function startGame() {
   state.pool = DATA.filter((r) => state.selected.has(r.t));
+  state.deck = shuffle(validRows(state.pool));
+  if (!state.deck.length) return;
   state.correct = 0;
   state.total = 0;
   state.streak = 0;

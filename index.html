@@ -8,7 +8,7 @@
 </head>
 <body>
   <header class="topbar">
-    <h1 class="title">汉字游戏</h1>
+    <h1 class="title">汉字游戏 — 第四册</h1>
     <div id="score" class="score hidden">
       <span id="score-correct">0</span>/<span id="score-total">0</span>
       <span id="streak" class="streak hidden"></span>
@@ -21,8 +21,8 @@
       <h2 class="heading">选课文 <span class="heading-sub">Choose lessons</span></h2>
       <div id="lesson-grid" class="lesson-grid"></div>
       <div class="menu-actions">
-        <button id="btn-all" type="button" class="btn btn-ghost">全选 Select all</button>
-        <button id="btn-none" type="button" class="btn btn-ghost">清空 Clear</button>
+        <button id="btn-all" type="button" class="btn btn-primary">全选 Select all</button>
+        <button id="btn-none" type="button" class="btn btn-danger">清空 Clear</button>
       </div>
       <p id="menu-count" class="count"></p>
       <button id="btn-start" type="button" class="btn btn-primary btn-big">开始 Start</button>
@@ -31,8 +31,8 @@
     <!-- Game -->
     <section id="screen-game" class="card hidden">
       <div class="game-top">
-        <button id="btn-back" type="button" class="btn btn-ghost">‹ 菜单 Menu</button>
-        <button id="btn-finish" type="button" class="btn btn-ghost">结束 Finish ›</button>
+        <button id="btn-back" type="button" class="btn btn-primary">‹ 菜单 Menu</button>
+        <button id="btn-finish" type="button" class="btn btn-danger">结束 Finish ›</button>
       </div>
       <p class="prompt">哪个词有这个字？Which phrase contains this character?</p>
       <div class="char-card">
@@ -58,7 +58,7 @@
       <p id="stat-lessons" class="count"></p>
       <div class="finish-actions">
         <button id="btn-again" type="button" class="btn btn-primary btn-big">再来一次 Play again</button>
-        <button id="btn-menu2" type="button" class="btn btn-ghost btn-big">菜单 Menu</button>
+        <button id="btn-menu2" type="button" class="btn btn-primary btn-big">菜单 Menu</button>
       </div>
     </section>
   </main>
