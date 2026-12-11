@@ -60,7 +60,7 @@ function renderMenu() {
   $("menu-count").textContent = `${state.selected.size} lesson(s) selected, ${n} characters`;
   $("btn-start").disabled = uniquePhrases(DATA.filter((r) => state.selected.has(r.t))).length < 4;
   if ($("btn-start").disabled) {
-    $("menu-count").textContent += " — select at least 4 distinct phrases to play";
+    $("menu-count").textContent += " — select at least 1 lesson to play";
   }
 }
 
