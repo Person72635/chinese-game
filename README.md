@@ -2,24 +2,31 @@
 
 https://person72635.github.io/chinese-game/
 
-A web game for practicing Chinese character recognition. A character is shown
-and the player picks the phrase that contains it.
+A web game for practicing Chinese vocabulary. Three modes:
+
+- **识字 Characters** — a character is shown, pick the phrase containing it
+- **中→英** — a Chinese phrase is shown, pick its English meaning
+- **英→中** — an English phrase is shown, pick the matching Chinese phrase
 
 ## How to play
 
-1. Select which lessons (课文) to practice.
-2. Each round shows one character — pick the correct phrase from 4 options
-   (or press keys 1–4).
-3. The game ends automatically once every character has been seen, or press
-   结束 Finish anytime to see your stats.
+1. Pick a mode, then select which lessons to practice. 识字 uses 第四册
+   only; the translation modes can also include HSK3.
+2. Each round shows one prompt. Pick the correct option from 4
+   or press keys 1–4.
+3. Every phrase/character is prompted exactly once, in random order. The
+   game ends automatically when the deck runs out, or press 结束 Finish
+   anytime to see your stats.
 
 ## Updating the data
 
-The phrase data lives in `工作簿2.csv` with columns `课文,字,词`
-(lesson, character, phrase). After editing it, regenerate `data.js`:
+Word lists live in `word_lists/` as CSVs:
+
+- `第四册.csv` — columns `课文,字,词,英文` (lesson, character, phrase, english)
+- `HSK3.csv` — columns `课文,英文,词` (lesson, english, phrase)
+
+After editing, regenerate `data.js`:
 
 ```
 python convert.py
 ```
-
-Currently only has data from Textbook 4 (第四册).
