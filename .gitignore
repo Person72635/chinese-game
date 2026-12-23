@@ -9,3 +9,6 @@ __pycache__/
 
 # Dev-only mobile preview
 mobile-preview.html
+
+# Logs
+logs.txt

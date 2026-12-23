@@ -61,6 +61,66 @@ body {
 .heading-sub { font-size: 13px; color: var(--muted); font-weight: 400; }
 .hint { font-size: 14px; color: var(--muted); margin: 0 0 16px; }
 
+/* Mode select */
+.mode-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.mode-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 14px 8px;
+  border: 2px solid var(--line);
+  border-bottom-width: 4px;
+  border-radius: 12px;
+  background: #fff;
+  cursor: pointer;
+  font-family: inherit;
+  color: var(--ink);
+  transition: background 0.12s, border-color 0.12s;
+}
+.mode-chip:hover { background: #f7f7f7; }
+.mode-chip .mode-zh { font-size: 20px; font-weight: 700; }
+.mode-chip .mode-en { font-size: 12px; color: var(--muted); }
+.mode-chip.selected {
+  border-color: var(--blue);
+  background: var(--blue-hover);
+}
+.mode-chip.selected .mode-zh { color: var(--blue); }
+
+/* Source groups (collapsible lesson sections) */
+.src-group { margin-bottom: 10px; }
+.src-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.src-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  padding: 10px 4px;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+  text-align: left;
+}
+.btn-sm { padding: 6px 12px; font-size: 13px; }
+.src-head:hover { color: var(--blue); }
+.src-head .caret { transition: transform 0.15s; display: inline-block; }
+.src-head.collapsed .caret { transform: rotate(-90deg); }
+.src-body { padding: 4px 0 10px; }
+.src-body.hidden { display: none; }
+
 /* Lesson select */
 .lesson-grid {
   display: grid;
@@ -97,7 +157,7 @@ body {
 .lesson-chip.selected .lesson-num { color: var(--green-dark); }
 
 .menu-actions { display: flex; gap: 10px; margin-bottom: 10px; }
-.count { font-size: 13px; color: var(--muted); margin: 0 0 16px; }
+.count { font-size: 13px; color: var(--muted); margin: 12px 0 16px; }
 
 /* Buttons */
 .btn {

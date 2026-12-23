@@ -8,7 +8,7 @@
 </head>
 <body>
   <header class="topbar">
-    <h1 class="title">汉字游戏 — 第四册</h1>
+    <h1 class="title">汉字游戏</h1>
     <div id="score" class="score hidden">
       <span id="score-correct">0</span>/<span id="score-total">0</span>
       <span id="streak" class="streak hidden"></span>
@@ -18,8 +18,47 @@
   <main class="wrap">
     <!-- Level select -->
     <section id="screen-menu" class="card">
+      <h2 class="heading">模式 <span class="heading-sub">Mode</span></h2>
+      <div id="mode-grid" class="mode-grid">
+        <button type="button" class="mode-chip" data-mode="char">
+          <span class="mode-zh">识字</span><span class="mode-en">Characters</span>
+        </button>
+        <button type="button" class="mode-chip" data-mode="zh-en">
+          <span class="mode-zh">中→英</span><span class="mode-en">CN → EN</span>
+        </button>
+        <button type="button" class="mode-chip" data-mode="en-zh">
+          <span class="mode-zh">英→中</span><span class="mode-en">EN → CN</span>
+        </button>
+      </div>
+
       <h2 class="heading">选课文 <span class="heading-sub">Choose lessons</span></h2>
-      <div id="lesson-grid" class="lesson-grid"></div>
+
+      <div class="src-group" id="grp-bk4">
+        <div class="src-row">
+          <button type="button" class="src-head" data-src="bk4">
+            <span class="caret">▾</span> 中文 第四册
+          </button>
+          <button type="button" class="btn btn-primary btn-sm" id="selall-bk4">全选</button>
+          <button type="button" class="btn btn-danger btn-sm" id="selnone-bk4">清空</button>
+        </div>
+        <div class="src-body" id="body-bk4">
+          <div class="lesson-grid" id="grid-bk4"></div>
+        </div>
+      </div>
+
+      <div class="src-group" id="grp-hsk3">
+        <div class="src-row">
+          <button type="button" class="src-head" data-src="hsk3">
+            <span class="caret">▾</span> HSK3
+          </button>
+          <button type="button" class="btn btn-primary btn-sm" id="selall-hsk3">全选</button>
+          <button type="button" class="btn btn-danger btn-sm" id="selnone-hsk3">清空</button>
+        </div>
+        <div class="src-body" id="body-hsk3">
+          <div class="lesson-grid" id="grid-hsk3"></div>
+        </div>
+      </div>
+
       <div class="menu-actions">
         <button id="btn-all" type="button" class="btn btn-primary">全选 Select all</button>
         <button id="btn-none" type="button" class="btn btn-danger">清空 Clear</button>
@@ -53,7 +92,7 @@
         <div class="stat"><span id="stat-score" class="stat-num"></span><span class="stat-label">正确 Correct</span></div>
         <div class="stat"><span id="stat-acc" class="stat-num"></span><span class="stat-label">准确率 Accuracy</span></div>
         <div class="stat"><span id="stat-streak" class="stat-num"></span><span class="stat-label">最高连击 Best streak</span></div>
-        <div class="stat"><span id="stat-chars" class="stat-num"></span><span class="stat-label">字 Characters</span></div>
+        <div class="stat"><span id="stat-chars" class="stat-num"></span><span class="stat-label" id="stat-chars-label">字 Characters</span></div>
       </div>
       <p id="stat-lessons" class="count"></p>
       <div class="finish-actions">
