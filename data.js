@@ -2022,5 +2022,1845 @@ const HSK3 = [
 "c": null,
 "p": "其实",
 "e": "actually"
+},
+{
+"t": 3,
+"c": null,
+"p": "还是",
+"e": "or"
+},
+{
+"t": 3,
+"c": null,
+"p": "爬山",
+"e": "to climb a mountain"
+},
+{
+"t": 3,
+"c": null,
+"p": "小心",
+"e": "careful"
+},
+{
+"t": 3,
+"c": null,
+"p": "裤子",
+"e": "pants"
+},
+{
+"t": 3,
+"c": null,
+"p": "记得",
+"e": "remember"
+},
+{
+"t": 3,
+"c": null,
+"p": "衬衫",
+"e": "shirt"
+},
+{
+"t": 3,
+"c": null,
+"p": "新鲜",
+"e": "fresh"
+},
+{
+"t": 3,
+"c": null,
+"p": "甜",
+"e": "sweet"
+},
+{
+"t": 3,
+"c": null,
+"p": "放着",
+"e": "put"
+},
+{
+"t": 3,
+"c": null,
+"p": "饮料",
+"e": "drinks"
+},
+{
+"t": 3,
+"c": null,
+"p": "或者",
+"e": "or"
+},
+{
+"t": 3,
+"c": null,
+"p": "舒服",
+"e": "comfortable"
+},
+{
+"t": 3,
+"c": null,
+"p": "花",
+"e": "flower"
+},
+{
+"t": 3,
+"c": null,
+"p": "绿色",
+"e": "green"
+}
+];
+const HSK2 = [
+{
+"t": 1,
+"c": null,
+"p": "旅游",
+"e": "travel"
+},
+{
+"t": 1,
+"c": null,
+"p": "觉得",
+"e": "to feel"
+},
+{
+"t": 1,
+"c": null,
+"p": "最",
+"e": "most"
+},
+{
+"t": 1,
+"c": null,
+"p": "为什么",
+"e": "why"
+},
+{
+"t": 1,
+"c": null,
+"p": "也",
+"e": "also"
+},
+{
+"t": 1,
+"c": null,
+"p": "运动",
+"e": "sport"
+},
+{
+"t": 1,
+"c": null,
+"p": "踢",
+"e": "to kick"
+},
+{
+"t": 1,
+"c": null,
+"p": "足球",
+"e": "soccer"
+},
+{
+"t": 1,
+"c": null,
+"p": "一起",
+"e": "together"
+},
+{
+"t": 1,
+"c": null,
+"p": "要",
+"e": "to want"
+},
+{
+"t": 1,
+"c": null,
+"p": "新",
+"e": "new"
+},
+{
+"t": 1,
+"c": null,
+"p": "它",
+"e": "it"
+},
+{
+"t": 1,
+"c": null,
+"p": "眼睛",
+"e": "eye"
+},
+{
+"t": 2,
+"c": null,
+"p": "生病",
+"e": "sick"
+},
+{
+"t": 2,
+"c": null,
+"p": "每",
+"e": "every"
+},
+{
+"t": 2,
+"c": null,
+"p": "早上",
+"e": "morning"
+},
+{
+"t": 2,
+"c": null,
+"p": "跑步",
+"e": "to run"
+},
+{
+"t": 2,
+"c": null,
+"p": "起床",
+"e": "to wake"
+},
+{
+"t": 2,
+"c": null,
+"p": "药",
+"e": "medicine"
+},
+{
+"t": 2,
+"c": null,
+"p": "身体",
+"e": "body"
+},
+{
+"t": 2,
+"c": null,
+"p": "出院",
+"e": "to be discharged from the hospital"
+},
+{
+"t": 2,
+"c": null,
+"p": "出",
+"e": "to exit"
+},
+{
+"t": 2,
+"c": null,
+"p": "高",
+"e": "tall"
+},
+{
+"t": 2,
+"c": null,
+"p": "米",
+"e": "meter"
+},
+{
+"t": 2,
+"c": null,
+"p": "知道",
+"e": "to know"
+},
+{
+"t": 2,
+"c": null,
+"p": "休息",
+"e": "to rest"
+},
+{
+"t": 2,
+"c": null,
+"p": "忙",
+"e": "busy"
+},
+{
+"t": 2,
+"c": null,
+"p": "时间",
+"e": "time"
+},
+{
+"t": 3,
+"c": null,
+"p": "手表",
+"e": "watch"
+},
+{
+"t": 3,
+"c": null,
+"p": "千",
+"e": "thousand"
+},
+{
+"t": 3,
+"c": null,
+"p": "报纸",
+"e": "newspaper"
+},
+{
+"t": 3,
+"c": null,
+"p": "送",
+"e": "to send"
+},
+{
+"t": 3,
+"c": null,
+"p": "一下",
+"e": "an attempt"
+},
+{
+"t": 3,
+"c": null,
+"p": "牛奶",
+"e": "milk"
+},
+{
+"t": 3,
+"c": null,
+"p": "房间",
+"e": "room"
+},
+{
+"t": 3,
+"c": null,
+"p": "丈夫",
+"e": "husband"
+},
+{
+"t": 3,
+"c": null,
+"p": "旁边",
+"e": "beside"
+},
+{
+"t": 3,
+"c": null,
+"p": "真",
+"e": "really"
+},
+{
+"t": 3,
+"c": null,
+"p": "粉色",
+"e": "pink"
+},
+{
+"t": 3,
+"c": null,
+"p": "颜色",
+"e": "color"
+},
+{
+"t": 3,
+"c": null,
+"p": "左边",
+"e": "left side"
+},
+{
+"t": 3,
+"c": null,
+"p": "红色",
+"e": "red"
+},
+{
+"t": 4,
+"c": null,
+"p": "生日",
+"e": "birthday"
+},
+{
+"t": 4,
+"c": null,
+"p": "快乐",
+"e": "happy"
+},
+{
+"t": 4,
+"c": null,
+"p": "给",
+"e": "to give"
+},
+{
+"t": 4,
+"c": null,
+"p": "接",
+"e": "to receive"
+},
+{
+"t": 4,
+"c": null,
+"p": "晚上",
+"e": "evening"
+},
+{
+"t": 4,
+"c": null,
+"p": "问",
+"e": "to ask"
+},
+{
+"t": 4,
+"c": null,
+"p": "非常",
+"e": "very much"
+},
+{
+"t": 4,
+"c": null,
+"p": "开始",
+"e": "to begin"
+},
+{
+"t": 4,
+"c": null,
+"p": "已经",
+"e": "already"
+},
+{
+"t": 4,
+"c": null,
+"p": "长",
+"e": "long"
+},
+{
+"t": 4,
+"c": null,
+"p": "两",
+"e": "two"
+},
+{
+"t": 4,
+"c": null,
+"p": "帮",
+"e": "to help"
+},
+{
+"t": 4,
+"c": null,
+"p": "介绍",
+"e": "to introduce"
+},
+{
+"t": 5,
+"c": null,
+"p": "外面",
+"e": "outside"
+},
+{
+"t": 5,
+"c": null,
+"p": "准备",
+"e": "to prepare"
+},
+{
+"t": 5,
+"c": null,
+"p": "鱼",
+"e": "fish"
+},
+{
+"t": 5,
+"c": null,
+"p": "件",
+"e": "piece"
+},
+{
+"t": 5,
+"c": null,
+"p": "还",
+"e": "rather"
+},
+{
+"t": 5,
+"c": null,
+"p": "可以",
+"e": "okay"
+},
+{
+"t": 5,
+"c": null,
+"p": "不错",
+"e": "not bad"
+},
+{
+"t": 5,
+"c": null,
+"p": "考试",
+"e": "test"
+},
+{
+"t": 5,
+"c": null,
+"p": "意思",
+"e": "meaning"
+},
+{
+"t": 5,
+"c": null,
+"p": "咖啡",
+"e": "coffee"
+},
+{
+"t": 5,
+"c": null,
+"p": "对",
+"e": "correct"
+},
+{
+"t": 5,
+"c": null,
+"p": "以后",
+"e": "after"
+},
+{
+"t": 6,
+"c": null,
+"p": "门",
+"e": "door"
+},
+{
+"t": 6,
+"c": null,
+"p": "外",
+"e": "outside"
+},
+{
+"t": 6,
+"c": null,
+"p": "自行车",
+"e": "bicycle"
+},
+{
+"t": 6,
+"c": null,
+"p": "羊肉",
+"e": "lamb"
+},
+{
+"t": 6,
+"c": null,
+"p": "好吃",
+"e": "yummy"
+},
+{
+"t": 6,
+"c": null,
+"p": "面条",
+"e": "noodles"
+},
+{
+"t": 6,
+"c": null,
+"p": "打篮球",
+"e": "to play basketball"
+},
+{
+"t": 6,
+"c": null,
+"p": "篮球",
+"e": "basketball"
+},
+{
+"t": 6,
+"c": null,
+"p": "因为",
+"e": "because"
+},
+{
+"t": 6,
+"c": null,
+"p": "所以",
+"e": "so"
+},
+{
+"t": 6,
+"c": null,
+"p": "游泳",
+"e": "to swim"
+},
+{
+"t": 6,
+"c": null,
+"p": "经常",
+"e": "often"
+},
+{
+"t": 6,
+"c": null,
+"p": "公斤",
+"e": "kilogram"
+},
+{
+"t": 6,
+"c": null,
+"p": "姐姐",
+"e": "elder sister"
+},
+{
+"t": 7,
+"c": null,
+"p": "教室",
+"e": "classroom"
+},
+{
+"t": 7,
+"c": null,
+"p": "机场",
+"e": "airport"
+},
+{
+"t": 7,
+"c": null,
+"p": "路",
+"e": "road"
+},
+{
+"t": 7,
+"c": null,
+"p": "离",
+"e": "to leave"
+},
+{
+"t": 7,
+"c": null,
+"p": "公司",
+"e": "company"
+},
+{
+"t": 7,
+"c": null,
+"p": "远",
+"e": "far"
+},
+{
+"t": 7,
+"c": null,
+"p": "公共汽车",
+"e": "bus"
+},
+{
+"t": 7,
+"c": null,
+"p": "公交车",
+"e": "bus"
+},
+{
+"t": 7,
+"c": null,
+"p": "小时",
+"e": "hour"
+},
+{
+"t": 7,
+"c": null,
+"p": "慢",
+"e": "slow"
+},
+{
+"t": 7,
+"c": null,
+"p": "快",
+"e": "fast"
+},
+{
+"t": 7,
+"c": null,
+"p": "过",
+"e": "to pass"
+},
+{
+"t": 7,
+"c": null,
+"p": "走",
+"e": "to walk"
+},
+{
+"t": 7,
+"c": null,
+"p": "到",
+"e": "to arrive"
+},
+{
+"t": 8,
+"c": null,
+"p": "再",
+"e": "Again"
+},
+{
+"t": 8,
+"c": null,
+"p": "让",
+"e": "to let"
+},
+{
+"t": 8,
+"c": null,
+"p": "告诉",
+"e": "to tell"
+},
+{
+"t": 8,
+"c": null,
+"p": "等",
+"e": "to wait"
+},
+{
+"t": 8,
+"c": null,
+"p": "找",
+"e": "to look for"
+},
+{
+"t": 8,
+"c": null,
+"p": "事情",
+"e": "things"
+},
+{
+"t": 8,
+"c": null,
+"p": "服务员",
+"e": "attendant"
+},
+{
+"t": 8,
+"c": null,
+"p": "白",
+"e": "white"
+},
+{
+"t": 8,
+"c": null,
+"p": "黑",
+"e": "black"
+},
+{
+"t": 8,
+"c": null,
+"p": "贵",
+"e": "expensive"
+},
+{
+"t": 9,
+"c": null,
+"p": "错",
+"e": "wrong"
+},
+{
+"t": 9,
+"c": null,
+"p": "从",
+"e": "from"
+},
+{
+"t": 9,
+"c": null,
+"p": "跳舞",
+"e": "to dance"
+},
+{
+"t": 9,
+"c": null,
+"p": "第一",
+"e": "first"
+},
+{
+"t": 9,
+"c": null,
+"p": "希望",
+"e": "to hope"
+},
+{
+"t": 9,
+"c": null,
+"p": "问题",
+"e": "question"
+},
+{
+"t": 9,
+"c": null,
+"p": "欢迎",
+"e": "to welcome"
+},
+{
+"t": 9,
+"c": null,
+"p": "上班",
+"e": "to work"
+},
+{
+"t": 9,
+"c": null,
+"p": "懂",
+"e": "to understand"
+},
+{
+"t": 9,
+"c": null,
+"p": "完",
+"e": "to finish"
+},
+{
+"t": 9,
+"c": null,
+"p": "题",
+"e": "question"
+},
+{
+"t": 10,
+"c": null,
+"p": "课",
+"e": "class"
+},
+{
+"t": 10,
+"c": null,
+"p": "帮助",
+"e": "help"
+},
+{
+"t": 10,
+"c": null,
+"p": "别",
+"e": "don't"
+},
+{
+"t": 10,
+"c": null,
+"p": "哥哥",
+"e": "elder brother"
+},
+{
+"t": 10,
+"c": null,
+"p": "鸡蛋",
+"e": "egg"
+},
+{
+"t": 10,
+"c": null,
+"p": "西瓜",
+"e": "watermelon"
+},
+{
+"t": 10,
+"c": null,
+"p": "正在",
+"e": "currently"
+},
+{
+"t": 10,
+"c": null,
+"p": "手机",
+"e": "cell phone"
+},
+{
+"t": 10,
+"c": null,
+"p": "洗",
+"e": "to wash"
+},
+{
+"t": 11,
+"c": null,
+"p": "唱歌",
+"e": "to sing"
+},
+{
+"t": 11,
+"c": null,
+"p": "男",
+"e": "man"
+},
+{
+"t": 11,
+"c": null,
+"p": "女",
+"e": "woman"
+},
+{
+"t": 11,
+"c": null,
+"p": "孩子",
+"e": "child"
+},
+{
+"t": 11,
+"c": null,
+"p": "右边",
+"e": "right side"
+},
+{
+"t": 11,
+"c": null,
+"p": "比",
+"e": "to compare"
+},
+{
+"t": 11,
+"c": null,
+"p": "便宜",
+"e": "cheap"
+},
+{
+"t": 11,
+"c": null,
+"p": "说话",
+"e": "to speak"
+},
+{
+"t": 11,
+"c": null,
+"p": "可能",
+"e": "maybe"
+},
+{
+"t": 11,
+"c": null,
+"p": "去年",
+"e": "last year"
+},
+{
+"t": 11,
+"c": null,
+"p": "姓",
+"e": "surname"
+},
+{
+"t": 12,
+"c": null,
+"p": "妻子",
+"e": "wife"
+},
+{
+"t": 12,
+"c": null,
+"p": "雪",
+"e": "snow"
+},
+{
+"t": 12,
+"c": null,
+"p": "零",
+"e": "zero"
+},
+{
+"t": 12,
+"c": null,
+"p": "度",
+"e": "degree"
+},
+{
+"t": 12,
+"c": null,
+"p": "穿",
+"e": "to wear"
+},
+{
+"t": 12,
+"c": null,
+"p": "进",
+"e": "to enter"
+},
+{
+"t": 12,
+"c": null,
+"p": "弟弟",
+"e": "younger brother"
+},
+{
+"t": 12,
+"c": null,
+"p": "近",
+"e": "near"
+},
+{
+"t": 13,
+"c": null,
+"p": "手",
+"e": "hand"
+},
+{
+"t": 13,
+"c": null,
+"p": "拿",
+"e": "to take"
+},
+{
+"t": 13,
+"c": null,
+"p": "铅笔",
+"e": "pencil"
+},
+{
+"t": 13,
+"c": null,
+"p": "班",
+"e": "class"
+},
+{
+"t": 13,
+"c": null,
+"p": "长",
+"e": "to grow"
+},
+{
+"t": 13,
+"c": null,
+"p": "笑",
+"e": "to smile"
+},
+{
+"t": 13,
+"c": null,
+"p": "宾馆",
+"e": "hotel"
+},
+{
+"t": 13,
+"c": null,
+"p": "一直",
+"e": "all along"
+},
+{
+"t": 13,
+"c": null,
+"p": "往",
+"e": "towards"
+},
+{
+"t": 13,
+"c": null,
+"p": "路口",
+"e": "intersection"
+},
+{
+"t": 14,
+"c": null,
+"p": "有意思",
+"e": "interesting"
+},
+{
+"t": 14,
+"c": null,
+"p": "但是",
+"e": "but"
+},
+{
+"t": 14,
+"c": null,
+"p": "虽然",
+"e": "although"
+},
+{
+"t": 14,
+"c": null,
+"p": "次",
+"e": "time"
+},
+{
+"t": 14,
+"c": null,
+"p": "玩儿",
+"e": "to play"
+},
+{
+"t": 14,
+"c": null,
+"p": "晴",
+"e": "sunny"
+},
+{
+"t": 14,
+"c": null,
+"p": "百",
+"e": "hundred"
+},
+{
+"t": 15,
+"c": null,
+"p": "日",
+"e": "day"
+},
+{
+"t": 15,
+"c": null,
+"p": "新年",
+"e": "New Year's"
+},
+{
+"t": 15,
+"c": null,
+"p": "票",
+"e": "ticket"
+},
+{
+"t": 15,
+"c": null,
+"p": "火车站",
+"e": "train station"
+},
+{
+"t": 15,
+"c": null,
+"p": "大家",
+"e": "everyone"
+},
+{
+"t": 15,
+"c": null,
+"p": "更",
+"e": "more"
+},
+{
+"t": 15,
+"c": null,
+"p": "妹妹",
+"e": "younger sister"
+},
+{
+"t": 15,
+"c": null,
+"p": "阴",
+"e": "cloudy"
+}
+];
+const HSK1 = [
+{
+"t": 1,
+"c": null,
+"p": "你好",
+"e": "how are you"
+},
+{
+"t": 1,
+"c": null,
+"p": "你们好",
+"e": "how are you guys"
+},
+{
+"t": 1,
+"c": null,
+"p": "对不起",
+"e": "sorry"
+},
+{
+"t": 1,
+"c": null,
+"p": "没关系",
+"e": "that's okay"
+},
+{
+"t": 2,
+"c": null,
+"p": "谢谢",
+"e": "thanks"
+},
+{
+"t": 2,
+"c": null,
+"p": "不客气",
+"e": "you're welcome"
+},
+{
+"t": 2,
+"c": null,
+"p": "再见",
+"e": "goodbye"
+},
+{
+"t": 3,
+"c": null,
+"p": "名字",
+"e": "name"
+},
+{
+"t": 3,
+"c": null,
+"p": "我",
+"e": "I"
+},
+{
+"t": 3,
+"c": null,
+"p": "老师",
+"e": "teacher"
+},
+{
+"t": 3,
+"c": null,
+"p": "学生",
+"e": "student"
+},
+{
+"t": 3,
+"c": null,
+"p": "中国",
+"e": "China"
+},
+{
+"t": 3,
+"c": null,
+"p": "美国",
+"e": "USA"
+},
+{
+"t": 4,
+"c": null,
+"p": "他是谁",
+"e": "who is he"
+},
+{
+"t": 4,
+"c": null,
+"p": "汉语",
+"e": "Chinese"
+},
+{
+"t": 4,
+"c": null,
+"p": "同学",
+"e": "classmate"
+},
+{
+"t": 4,
+"c": null,
+"p": "朋友",
+"e": "friend"
+},
+{
+"t": 4,
+"c": null,
+"p": "哪里",
+"e": "where"
+},
+{
+"t": 5,
+"c": null,
+"p": "家人",
+"e": "family"
+},
+{
+"t": 5,
+"c": null,
+"p": "女儿",
+"e": "daughter"
+},
+{
+"t": 5,
+"c": null,
+"p": "九岁",
+"e": "nine years old"
+},
+{
+"t": 5,
+"c": null,
+"p": "今年",
+"e": "this year"
+},
+{
+"t": 5,
+"c": null,
+"p": "多大",
+"e": "how old"
+},
+{
+"t": 6,
+"c": null,
+"p": "妈妈",
+"e": "mom"
+},
+{
+"t": 6,
+"c": null,
+"p": "做菜",
+"e": "to cook"
+},
+{
+"t": 6,
+"c": null,
+"p": "好吃",
+"e": "delicious"
+},
+{
+"t": 6,
+"c": null,
+"p": "很好",
+"e": "very good"
+},
+{
+"t": 6,
+"c": null,
+"p": "写字",
+"e": "to write characters"
+},
+{
+"t": 6,
+"c": null,
+"p": "汉字",
+"e": "Chinese characters"
+},
+{
+"t": 6,
+"c": null,
+"p": "读",
+"e": "to read"
+},
+{
+"t": 7,
+"c": null,
+"p": "请问",
+"e": "may I ask"
+},
+{
+"t": 7,
+"c": null,
+"p": "今天",
+"e": "today"
+},
+{
+"t": 7,
+"c": null,
+"p": "四号",
+"e": "the 4th"
+},
+{
+"t": 7,
+"c": null,
+"p": "星期五",
+"e": "Friday"
+},
+{
+"t": 7,
+"c": null,
+"p": "六月",
+"e": "June"
+},
+{
+"t": 7,
+"c": null,
+"p": "昨天",
+"e": "yesterday"
+},
+{
+"t": 7,
+"c": null,
+"p": "明天",
+"e": "tomorrow"
+},
+{
+"t": 7,
+"c": null,
+"p": "学校",
+"e": "school"
+},
+{
+"t": 7,
+"c": null,
+"p": "看书",
+"e": "to read a book"
+},
+{
+"t": 8,
+"c": null,
+"p": "想",
+"e": "to think"
+},
+{
+"t": 8,
+"c": null,
+"p": "喝茶",
+"e": "to drink tea"
+},
+{
+"t": 8,
+"c": null,
+"p": "吃晚饭",
+"e": "to eat dinner"
+},
+{
+"t": 8,
+"c": null,
+"p": "米饭",
+"e": "rice"
+},
+{
+"t": 8,
+"c": null,
+"p": "下午",
+"e": "afternoon"
+},
+{
+"t": 8,
+"c": null,
+"p": "商店",
+"e": "store"
+},
+{
+"t": 8,
+"c": null,
+"p": "买东西",
+"e": "to buy something"
+},
+{
+"t": 8,
+"c": null,
+"p": "杯子",
+"e": "cup"
+},
+{
+"t": 8,
+"c": null,
+"p": "这个",
+"e": "this"
+},
+{
+"t": 8,
+"c": null,
+"p": "多少钱",
+"e": "how much"
+},
+{
+"t": 8,
+"c": null,
+"p": "七块钱",
+"e": "7 dollars"
+},
+{
+"t": 8,
+"c": null,
+"p": "那个",
+"e": "that"
+},
+{
+"t": 9,
+"c": null,
+"p": "小猫",
+"e": "little cat"
+},
+{
+"t": 9,
+"c": null,
+"p": "哪儿",
+"e": "where"
+},
+{
+"t": 9,
+"c": null,
+"p": "那儿",
+"e": "there"
+},
+{
+"t": 9,
+"c": null,
+"p": "小狗",
+"e": "little dog"
+},
+{
+"t": 9,
+"c": null,
+"p": "椅子",
+"e": "chair"
+},
+{
+"t": 9,
+"c": null,
+"p": "下面",
+"e": "under"
+},
+{
+"t": 9,
+"c": null,
+"p": "工作",
+"e": "work"
+},
+{
+"t": 9,
+"c": null,
+"p": "儿子",
+"e": "son"
+},
+{
+"t": 9,
+"c": null,
+"p": "医院",
+"e": "hospital"
+},
+{
+"t": 9,
+"c": null,
+"p": "医生",
+"e": "doctor"
+},
+{
+"t": 9,
+"c": null,
+"p": "爸爸",
+"e": "Dad"
+},
+{
+"t": 10,
+"c": null,
+"p": "桌子",
+"e": "table"
+},
+{
+"t": 10,
+"c": null,
+"p": "上面",
+"e": "above"
+},
+{
+"t": 10,
+"c": null,
+"p": "电脑",
+"e": "computer"
+},
+{
+"t": 10,
+"c": null,
+"p": "和",
+"e": "and"
+},
+{
+"t": 10,
+"c": null,
+"p": "课本",
+"e": "textbook"
+},
+{
+"t": 10,
+"c": null,
+"p": "里面",
+"e": "inside"
+},
+{
+"t": 10,
+"c": null,
+"p": "前面",
+"e": "front"
+},
+{
+"t": 10,
+"c": null,
+"p": "后面",
+"e": "behind"
+},
+{
+"t": 10,
+"c": null,
+"p": "没有",
+"e": "to not have"
+},
+{
+"t": 10,
+"c": null,
+"p": "能",
+"e": "can"
+},
+{
+"t": 10,
+"c": null,
+"p": "请坐",
+"e": "please sit"
+},
+{
+"t": 11,
+"c": null,
+"p": "现在",
+"e": "now"
+},
+{
+"t": 11,
+"c": null,
+"p": "八点",
+"e": "8 o'clock"
+},
+{
+"t": 11,
+"c": null,
+"p": "分钟",
+"e": "minute"
+},
+{
+"t": 11,
+"c": null,
+"p": "中午",
+"e": "noon"
+},
+{
+"t": 11,
+"c": null,
+"p": "时候",
+"e": "when"
+},
+{
+"t": 11,
+"c": null,
+"p": "回家",
+"e": "return home"
+},
+{
+"t": 11,
+"c": null,
+"p": "我们",
+"e": "we"
+},
+{
+"t": 11,
+"c": null,
+"p": "电影",
+"e": "movie"
+},
+{
+"t": 11,
+"c": null,
+"p": "住",
+"e": "to reside"
+},
+{
+"t": 11,
+"c": null,
+"p": "北京",
+"e": "Beijing"
+},
+{
+"t": 12,
+"c": null,
+"p": "天气",
+"e": "weather"
+},
+{
+"t": 12,
+"c": null,
+"p": "怎么样",
+"e": "how"
+},
+{
+"t": 12,
+"c": null,
+"p": "太热",
+"e": "too hot"
+},
+{
+"t": 12,
+"c": null,
+"p": "很冷",
+"e": "very cold"
+},
+{
+"t": 12,
+"c": null,
+"p": "下雨",
+"e": "raining"
+},
+{
+"t": 12,
+"c": null,
+"p": "小姐",
+"e": "Miss"
+},
+{
+"t": 12,
+"c": null,
+"p": "身体",
+"e": "body"
+},
+{
+"t": 12,
+"c": null,
+"p": "爱",
+"e": "love"
+},
+{
+"t": 12,
+"c": null,
+"p": "一些",
+"e": "some"
+},
+{
+"t": 12,
+"c": null,
+"p": "水果",
+"e": "fruit"
+},
+{
+"t": 12,
+"c": null,
+"p": "水",
+"e": "water"
+},
+{
+"t": 13,
+"c": null,
+"p": "喂",
+"e": "hello"
+},
+{
+"t": 13,
+"c": null,
+"p": "也",
+"e": "also"
+},
+{
+"t": 13,
+"c": null,
+"p": "学习",
+"e": "study"
+},
+{
+"t": 13,
+"c": null,
+"p": "上午",
+"e": "morning"
+},
+{
+"t": 13,
+"c": null,
+"p": "睡觉",
+"e": "to sleep"
+},
+{
+"t": 13,
+"c": null,
+"p": "电视",
+"e": "TV"
+},
+{
+"t": 13,
+"c": null,
+"p": "喜欢",
+"e": "to like"
+},
+{
+"t": 13,
+"c": null,
+"p": "给",
+"e": "to give"
+},
+{
+"t": 13,
+"c": null,
+"p": "打电话",
+"e": "to call"
+},
+{
+"t": 14,
+"c": null,
+"p": "东西",
+"e": "things"
+},
+{
+"t": 14,
+"c": null,
+"p": "一点儿",
+"e": "a bit"
+},
+{
+"t": 14,
+"c": null,
+"p": "苹果",
+"e": "apple"
+},
+{
+"t": 14,
+"c": null,
+"p": "看见",
+"e": "to see"
+},
+{
+"t": 14,
+"c": null,
+"p": "先生",
+"e": "Mr."
+},
+{
+"t": 14,
+"c": null,
+"p": "开车",
+"e": "to drive a car"
+},
+{
+"t": 14,
+"c": null,
+"p": "回来",
+"e": "to return"
+},
+{
+"t": 14,
+"c": null,
+"p": "衣服",
+"e": "clothing"
+},
+{
+"t": 14,
+"c": null,
+"p": "漂亮",
+"e": "pretty"
+},
+{
+"t": 14,
+"c": null,
+"p": "不少",
+"e": "quite a few"
+},
+{
+"t": 14,
+"c": null,
+"p": "这些",
+"e": "these"
+},
+{
+"t": 14,
+"c": null,
+"p": "都",
+"e": "all"
+},
+{
+"t": 15,
+"c": null,
+"p": "认识",
+"e": "to recognize"
+},
+{
+"t": 15,
+"c": null,
+"p": "大学",
+"e": "college"
+},
+{
+"t": 15,
+"c": null,
+"p": "饭店",
+"e": "restaurant"
+},
+{
+"t": 15,
+"c": null,
+"p": "出租车",
+"e": "taxi"
+},
+{
+"t": 15,
+"c": null,
+"p": "一起",
+"e": "together"
+},
+{
+"t": 15,
+"c": null,
+"p": "高兴",
+"e": "happy"
+},
+{
+"t": 15,
+"c": null,
+"p": "听见",
+"e": "to hear"
+},
+{
+"t": 15,
+"c": null,
+"p": "飞机",
+"e": "airplane"
 }
 ];

@@ -5,8 +5,10 @@
 const $ = (id) => document.getElementById(id);
 
 const SOURCES = {
-  bk4: { name: "中文 第四册", tag: "第四册", data: BK4 },
   hsk3: { name: "HSK3", tag: "HSK3", data: HSK3 },
+  hsk2: { name: "HSK2", tag: "HSK2", data: HSK2 },
+  hsk1: { name: "HSK1", tag: "HSK1", data: HSK1 },
+  bk4: { name: "中文 第四册", tag: "第四册", data: BK4 },
 };
 for (const [key, src] of Object.entries(SOURCES)) {
   src.data.forEach((r) => (r.s = key));
@@ -36,7 +38,7 @@ const MODES = {
     exclude: () => false,
     valid: (r) => r.p && r.e,
     hint: "What does this mean in English?",
-    sources: ["bk4", "hsk3"],
+    sources: ["bk4", "hsk3", "hsk2", "hsk1"],
   },
   "en-zh": {
     label: "英→中",
@@ -49,7 +51,7 @@ const MODES = {
     exclude: () => false,
     valid: (r) => r.e && r.p,
     hint: "Which phrase matches this English?",
-    sources: ["bk4", "hsk3"],
+    sources: ["bk4", "hsk3", "hsk2", "hsk1"],
   },
 };
 
